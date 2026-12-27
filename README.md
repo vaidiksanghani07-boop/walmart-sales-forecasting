@@ -17,8 +17,6 @@ The project uses the Walmart Store Sales dataset containing:
 - Date and Holiday information
 - Temperature
 - Fuel Price
-- CPI
-- Unemployment
 - Markdown features
 - Store Type and Size
 
@@ -51,7 +49,7 @@ Hyperparameter tuning was performed for Random Forest and XGBoost using `Randomi
 
 ## 📈 Model Results
 
- Linear Regression -> MSE -460,782,215.62 | MAE - 14,377.53 | |R2 socre - 0.1164 |
+ Linear Regression -> MSE - 460,782,215.62 | MAE - 14,377.53 | |R2 socre - 0.1164 |
 Random Forest  -> MSE - 225,985,700.97 | MAE - 9,253.41 |  |R2 score - 0.5666 |
 **XGBoost**  -> **MSE - 58,083,207.55 |MAE - 4,590.57|  | R2 score - 0.8886 |**
 **
