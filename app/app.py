@@ -8,6 +8,7 @@ st.title("Sales Forcasting")
 
 model_path = Path(__file__).parent.parent / "models" / "best_xgboost.pkl"
 
+
 model = joblib.load(model_path)
 
 st.write("This application predicts weekly sales using a trained XGBoost model.")
